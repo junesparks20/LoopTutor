@@ -1,47 +1,160 @@
-# Secrets
+# ==========================================
+# LoopTutor - Secrets and credentials
+# ==========================================
 .env
 .env.*
 !.env.example
+.envrc
+.pypirc
+.streamlit/secrets.toml
 
+# ==========================================
 # Python environments
+# ==========================================
 .venv/
 .venv*/
 venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+conda-meta/
 
-# Python cache and test files
+# ==========================================
+# Python cache and compiled files
+# ==========================================
 __pycache__/
-*.py[cod]
+*.py[codz]
+*$py.class
+*.so
 .pytest_cache/
 .mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
 .ruff_cache/
+cython_debug/
 
-# Research datasets
+# ==========================================
+# Build and distribution
+# ==========================================
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+
+# ==========================================
+# Test and coverage files
+# ==========================================
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+*.lcov
+.hypothesis/
+cover/
+
+# ==========================================
+# Research datasets - DO NOT PUBLISH
+# ==========================================
 Data/
 data/
 Data.zip
 
-# Local database files (keep database Python and SQL source code)
+# ==========================================
+# Local databases and research outputs
+# ==========================================
 *.db
 *.sqlite
 *.sqlite3
+db.sqlite3-journal
 database/__pycache__/
 results/research_runs/
-
-# Evaluation CSVs: review before publishing
 results/evaluation/*.csv
 
-# Streamlit secrets
-.streamlit/secrets.toml
-
-# Editors and operating systems
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-# Local serialized research objects
+# ==========================================
+# Serialized research objects
+# ==========================================
 *.p
 *.pkl
 *.pickle
 
-# Local logs and temporary files
+# ==========================================
+# Logs and temporary files
+# ==========================================
 *.log
+pip-log.txt
+pip-delete-this-directory.txt
+tempCodeRunnerFile.py
+local_settings.py
+*.pid
+*.rdb
+*.aof
+
+# ==========================================
+# Editors and operating systems
+# ==========================================
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+.ropeproject
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Notebooks and documentation builds
+# ==========================================
+.ipynb_checkpoints
+docs/_build/
+.pybuilder/
+target/
+site/
+
+# ==========================================
+# Other tools
+# ==========================================
+.pdm-python
+.pdm-build/
+.pixi/
+__pypackages__/
+.abstra/
+.scrapy/
+.webassets-cache
+instance/
+marimo/_static/
+marimo/_lsp/
+__marimo__/
+
+# Package manager lockfiles (keep commented unless intentionally ignored)
+# Pipfile.lock
+# uv.lock
+# poetry.lock
+# poetry.toml
+# pdm.lock
+# pdm.toml
+# .python-version
+# .idea/
